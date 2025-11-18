@@ -20,11 +20,12 @@ services:
     environment:
       PG_HOST: db
       CORS_ORIGIN: http://localhost:5173
-    command: npm run server
+    command: sh -c "npm ci && npm run server"
     depends_on:
       - db
     ports:
       - "5000:5000"
+    restart: unless-stopped
   frontend:
     image: node:22
     working_dir: /usr/src/app
@@ -32,10 +33,11 @@ services:
       - ./frontend:/usr/src/app
     environment:
       VITE_API_BASE_URL: http://localhost:5000/api/v1
-    command: npm run dev -- --host 0.0.0.0
+    command: sh -c "npm ci && npm run dev -- --host 0.0.0.0"
     depends_on:
       - backend
     ports:
       - "5173:5173"
+    restart: unless-stopped
 volumes:
   db_data:
