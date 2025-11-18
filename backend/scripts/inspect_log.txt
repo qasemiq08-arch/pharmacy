@@ -1,0 +1,5 @@
+2025-11-08T17:22:27.484Z - 🚀 Starting database inspection...
+2025-11-08T17:22:27.523Z - ✅ Database connection OK
+2025-11-08T17:22:27.533Z - ⚠️ No tables found in the database.
+2025-11-08T17:22:27.535Z - 
+🔚 Inspection finished.

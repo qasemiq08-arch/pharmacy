@@ -1,0 +1,44 @@
+.user-management-container {
+  padding: 20px;
+  font-family: var(--font-family-base);
+  direction: rtl;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.user-management-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: var(--shadow-sm);
+}
+
+.users-table th, .users-table td {
+  border: 1px solid var(--color-border);
+  padding: 12px;
+  text-align: right;
+  color: var(--color-text);
+}
+
+.users-table th {
+  background-color: var(--color-table-header);
+}
+
+.users-table tr:nth-child(even) {
+  background-color: var(--color-table-row-alt);
+}
+
+.users-table tr:hover {
+  background-color: var(--color-table-row-alt);
+  filter: brightness(0.97);
+}
+
+.users-table select {
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+}

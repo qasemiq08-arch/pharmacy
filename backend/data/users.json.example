@@ -1,0 +1,16 @@
+[
+  {
+    "name": "مدیر سیستم",
+    "email": "admin@example.com",
+    "password": "$2a$10$WqKQ8b2VwCzIYfM0j1r1AOmr1kQhNfRkU7gkOe7iP2m8xvDk2cJ/C", 
+    "role": "admin",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "name": "کاربر نمونه",
+    "email": "user@example.com",
+    "password": "$2a$10$WqKQ8b2VwCzIYfM0j1r1AOmr1kQhNfRkU7gkOe7iP2m8xvDk2cJ/C",
+    "role": "user",
+    "createdAt": "2024-01-02T00:00:00.000Z"
+  }
+]

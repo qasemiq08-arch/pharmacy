@@ -1,0 +1,85 @@
+.
+returns-container {
+  padding: 16px;
+}
+
+.returns-inputs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.returns-input {
+  flex: 1;
+  padding: 8px 10px;
+}
+
+.returns-results ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 16px;
+}
+
+.returns-result-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 8px;
+}
+
+.returns-result-item .muted {
+  color: var(--color-muted);
+  margin: 0 8px;
+}
+
+.returns-table-wrapper {
+  overflow-x: auto;
+}
+
+.returns-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.returns-table th,
+.returns-table td {
+  border: 1px solid var(--color-border);
+  padding: 8px;
+  text-align: center;
+  color: var(--color-text);
+}
+
+.returns-table th {
+  background: var(--color-table-header);
+}
+
+.returns-table tbody tr:nth-child(even) {
+  background: var(--color-table-row-alt);
+}
+
+.returns-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.returns-actions button {
+  margin-left: 8px;
+}
+
+button.danger {
+  background-color: var(--color-danger);
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button.danger:hover {
+  filter: brightness(0.92);
+}

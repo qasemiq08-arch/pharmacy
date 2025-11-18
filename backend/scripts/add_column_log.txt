@@ -1,0 +1,14 @@
+2025-11-08T16:39:12.380Z - 🚀 Starting add-column migration for IranDrugs.genericNameFa ...
+2025-11-08T16:39:12.736Z - ✅ Database connection OK
+2025-11-08T16:39:12.840Z - ℹ️ Current columns: id, genericCode, genericName, brandName, supplier
+2025-11-08T16:39:12.840Z - 📦 Adding column genericNameFa (TEXT, nullable) ...
+2025-11-08T16:39:12.856Z - ✅ Column genericNameFa added successfully.
+2025-11-08T16:39:12.881Z - 🔎 Columns after migration: id, genericCode, genericName, brandName, supplier, genericNameFa
+2025-11-08T16:39:12.887Z - 🔚 Migration finished.
+2025-11-09T03:11:53.862Z - 🚀 Starting add-column migration for IranDrugs.brandNameFa ...
+2025-11-09T03:11:54.168Z - ✅ Database connection OK
+2025-11-09T03:11:54.290Z - ℹ️ Current columns: id, genericCode, genericName, brandName, supplier, genericNameFa
+2025-11-09T03:11:54.291Z - 📦 Adding column brandNameFa (TEXT, nullable) ...
+2025-11-09T03:11:54.310Z - ✅ Column brandNameFa added successfully.
+2025-11-09T03:11:54.331Z - 🔎 Columns after migration: id, genericCode, genericName, brandName, supplier, genericNameFa, brandNameFa
+2025-11-09T03:11:54.338Z - 🔚 Migration finished.

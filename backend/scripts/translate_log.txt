@@ -1,0 +1,15 @@
+2025-11-09T02:51:55.155Z - 🚀 Starting translation population for IranDrugs.genericNameFa ...
+2025-11-09T02:51:55.409Z - ✅ Database connection OK
+2025-11-09T02:51:56.170Z - ⏩ Progress: processed 5000 rows
+2025-11-09T02:51:56.987Z - ⏩ Progress: processed 10000 rows
+2025-11-09T02:51:57.563Z - ⏩ Progress: processed 15000 rows
+2025-11-09T02:51:57.923Z - ⏩ Progress: processed 20000 rows
+2025-11-09T02:51:58.324Z - ⏩ Progress: processed 25000 rows
+2025-11-09T02:51:58.813Z - 
+🎉 === TRANSLATION SUMMARY ===
+2025-11-09T02:51:58.814Z - 📊 Total processed: 29555
+2025-11-09T02:51:58.814Z - ✅ Copied existing Persian: 0
+2025-11-09T02:51:58.814Z - 📝 Heuristic translated: 28044
+2025-11-09T02:51:58.815Z - ✍️ Overwritten existing: 317
+2025-11-09T02:51:58.815Z - ⏭️ Unchanged: 27727
+2025-11-09T02:51:58.821Z - 🔚 Translation finished.

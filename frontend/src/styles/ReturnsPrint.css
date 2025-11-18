@@ -1,0 +1,20 @@
+@media print {
+  .returns-form-extra,
+  .returns-inputs,
+  .returns-results,
+  .returns-table-wrapper,
+  .returns-summary {
+    display: none !important;
+  }
+
+  .returns-receipt {
+    display: block !important;
+    direction: rtl;
+    font-family: var(--font-family-base);
+    padding: 12px;
+  }
+
+  .returns-receipt h3 {
+    margin-top: 0;
+  }
+}

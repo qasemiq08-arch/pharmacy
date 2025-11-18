@@ -1,0 +1,33 @@
+name: CI
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Backend install
+        working-directory: backend
+        run: npm ci
+      - name: Backend lint
+        working-directory: backend
+        run: npm run lint
+      - name: Backend test
+        working-directory: backend
+        run: npm test
+      - name: Frontend install
+        working-directory: frontend
+        run: npm ci
+      - name: Frontend lint
+        working-directory: frontend
+        run: npm run lint
+      - name: Frontend test
+        working-directory: frontend
+        run: npm run test

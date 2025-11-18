@@ -1,0 +1,429 @@
+id,genericCode,genericName,genericNameFa,expected,missing,match
+262,53455,"ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE / ASCORBIC ACID TABLET ORAL 500 mg/2 mg/15 mg/5 mg/38 mg","استامینوفن / کلرفنیرامین / دکسترومتورفان / فنیل‌افرین / اسید آسکوربیک قرص خوراکی 500mg/2mg/15mg/5mg/38mg","دکسترومتورفان / فنیل‌افرین / اسید آسکوربیک","",OK
+263,50341,"ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg/5 mg/2.5 mg/5mL 120 mL","استامینوفن / کلرفنیرامین / دکسترومتورفان / فنیل‌افرین شربت خوراکی 160mg/1mg/5mg/2.5mg/5mL 120mL","دکسترومتورفان / فنیل‌افرین","",OK
+264,50341,"ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg/5 mg/2.5 mg/5mL 120 mL","استامینوفن / کلرفنیرامین / دکسترومتورفان / فنیل‌افرین شربت خوراکی 160mg/1mg/5mg/2.5mg/5mL 120mL","دکسترومتورفان / فنیل‌افرین","",OK
+265,50341,"ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg/5 mg/2.5 mg/5mL 120 mL","استامینوفن / کلرفنیرامین / دکسترومتورفان / فنیل‌افرین شربت خوراکی 160mg/1mg/5mg/2.5mg/5mL 120mL","دکسترومتورفان / فنیل‌افرین","",OK
+266,50378,"ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg/5 mg/2.5 mg/5mL 200 mL","استامینوفن / کلرفنیرامین / دکسترومتورفان / فنیل‌افرین شربت خوراکی 160mg/1mg/5mg/2.5mg/5mL 200mL","دکسترومتورفان / فنیل‌افرین","",OK
+267,50378,"ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg/5 mg/2.5 mg/5mL 200 mL","استامینوفن / کلرفنیرامین / دکسترومتورفان / فنیل‌افرین شربت خوراکی 160mg/1mg/5mg/2.5mg/5mL 200mL","دکسترومتورفان / فنیل‌افرین","",OK
+268,51915,"ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg/5 mg/2.5 mg/5mL 60 mL","استامینوفن / کلرفنیرامین / دکسترومتورفان / فنیل‌افرین شربت خوراکی 160mg/1mg/5mg/2.5mg/5mL 60mL","دکسترومتورفان / فنیل‌افرین","",OK
+269,51915,"ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg/5 mg/2.5 mg/5mL 60 mL","استامینوفن / کلرفنیرامین / دکسترومتورفان / فنیل‌افرین شربت خوراکی 160mg/1mg/5mg/2.5mg/5mL 60mL","دکسترومتورفان / فنیل‌افرین","",OK
+270,51915,"ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg/5 mg/2.5 mg/5mL 60 mL","استامینوفن / کلرفنیرامین / دکسترومتورفان / فنیل‌افرین شربت خوراکی 160mg/1mg/5mg/2.5mg/5mL 60mL","دکسترومتورفان / فنیل‌افرین","",OK
+271,51915,"ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg/5 mg/2.5 mg/5mL 60 mL","استامینوفن / کلرفنیرامین / دکسترومتورفان / فنیل‌افرین شربت خوراکی 160mg/1mg/5mg/2.5mg/5mL 60mL","دکسترومتورفان / فنیل‌افرین","",OK
+272,51915,"ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 160 mg/1 mg/5 mg/2.5 mg/5mL 60 mL","استامینوفن / کلرفنیرامین / دکسترومتورفان / فنیل‌افرین شربت خوراکی 160mg/1mg/5mg/2.5mg/5mL 60mL","دکسترومتورفان / فنیل‌افرین","",OK
+347,52273,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 120 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 120mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+348,52273,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 120 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 120mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+349,52273,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 120 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 120mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+350,52273,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 120 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 120mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+351,52273,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 120 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 120mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+352,52273,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 120 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 120mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+353,52273,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 120 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 120mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+354,52273,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 120 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 120mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+355,52273,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 120 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 120mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+356,52273,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 120 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 120mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+357,52273,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 120 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 120mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+358,52274,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 200 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 200mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+359,52274,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 200 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 200mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+360,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+361,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+362,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+363,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+364,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+365,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+366,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+367,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+368,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+369,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+370,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+371,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+372,21832,"ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE SYRUP ORAL 160 mg/12.5 mg/2.5 mg/5mL 60 mL","استامینوفن / دیفن‌هیدرامین / فنیل‌افرین شربت خوراکی 160mg/12.5mg/2.5mg/5mL 60mL","فنیل‌افرین / دیفن‌هیدرامین","",OK
+373,22078,"ACETAMINOPHEN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 125 mg/50 mg/2.5 mg/5mL 120 mL","استامینوفن / گایافنزین / فنیل‌افرین شربت خوراکی 125mg/50mg/2.5mg/5mL 120mL","فنیل‌افرین / گایافنزین","",OK
+374,22078,"ACETAMINOPHEN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 125 mg/50 mg/2.5 mg/5mL 120 mL","استامینوفن / گایافنزین / فنیل‌افرین شربت خوراکی 125mg/50mg/2.5mg/5mL 120mL","فنیل‌افرین / گایافنزین","",OK
+375,22078,"ACETAMINOPHEN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 125 mg/50 mg/2.5 mg/5mL 120 mL","استامینوفن / گایافنزین / فنیل‌افرین شربت خوراکی 125mg/50mg/2.5mg/5mL 120mL","فنیل‌افرین / گایافنزین","",OK
+376,22078,"ACETAMINOPHEN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 125 mg/50 mg/2.5 mg/5mL 120 mL","استامینوفن / گایافنزین / فنیل‌افرین شربت خوراکی 125mg/50mg/2.5mg/5mL 120mL","فنیل‌افرین / گایافنزین","",OK
+377,22078,"ACETAMINOPHEN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 125 mg/50 mg/2.5 mg/5mL 120 mL","استامینوفن / گایافنزین / فنیل‌افرین شربت خوراکی 125mg/50mg/2.5mg/5mL 120mL","فنیل‌افرین / گایافنزین","",OK
+378,22078,"ACETAMINOPHEN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 125 mg/50 mg/2.5 mg/5mL 120 mL","استامینوفن / گایافنزین / فنیل‌افرین شربت خوراکی 125mg/50mg/2.5mg/5mL 120mL","فنیل‌افرین / گایافنزین","",OK
+379,52271,"ACETAMINOPHEN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 125 mg/50 mg/2.5 mg/5mL 200 mL","استامینوفن / گایافنزین / فنیل‌افرین شربت خوراکی 125mg/50mg/2.5mg/5mL 200mL","فنیل‌افرین / گایافنزین","",OK
+380,52665,"ACETAMINOPHEN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 125 mg/50 mg/2.5 mg/5mL 60 mL","استامینوفن / گایافنزین / فنیل‌افرین شربت خوراکی 125mg/50mg/2.5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+381,52665,"ACETAMINOPHEN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 125 mg/50 mg/2.5 mg/5mL 60 mL","استامینوفن / گایافنزین / فنیل‌افرین شربت خوراکی 125mg/50mg/2.5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+382,52665,"ACETAMINOPHEN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 125 mg/50 mg/2.5 mg/5mL 60 mL","استامینوفن / گایافنزین / فنیل‌افرین شربت خوراکی 125mg/50mg/2.5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+788,11756,"ACETYLCYSTEINE / ASCORBIC ACID POWDER ORAL 600 mg/75 mg","اکهتیلکیستهینه / اسکوربیک اکید پوودهر خوراکی 600mg/75mg","اسید آسکوربیک","اسید آسکوربیک",MISMATCH
+789,11756,"ACETYLCYSTEINE / ASCORBIC ACID POWDER ORAL 600 mg/75 mg","اکهتیلکیستهینه / اسکوربیک اکید پوودهر خوراکی 600mg/75mg","اسید آسکوربیک","اسید آسکوربیک",MISMATCH
+790,11756,"ACETYLCYSTEINE / ASCORBIC ACID POWDER ORAL 600 mg/75 mg","اکهتیلکیستهینه / اسکوربیک اکید پوودهر خوراکی 600mg/75mg","اسید آسکوربیک","اسید آسکوربیک",MISMATCH
+791,11756,"ACETYLCYSTEINE / ASCORBIC ACID POWDER ORAL 600 mg/75 mg","اکهتیلکیستهینه / اسکوربیک اکید پوودهر خوراکی 600mg/75mg","اسید آسکوربیک","اسید آسکوربیک",MISMATCH
+792,11756,"ACETYLCYSTEINE / ASCORBIC ACID POWDER ORAL 600 mg/75 mg","اکهتیلکیستهینه / اسکوربیک اکید پوودهر خوراکی 600mg/75mg","اسید آسکوربیک","اسید آسکوربیک",MISMATCH
+793,11756,"ACETYLCYSTEINE / ASCORBIC ACID POWDER ORAL 600 mg/75 mg","اکهتیلکیستهینه / اسکوربیک اکید پوودهر خوراکی 600mg/75mg","اسید آسکوربیک","اسید آسکوربیک",MISMATCH
+794,11756,"ACETYLCYSTEINE / ASCORBIC ACID POWDER ORAL 600 mg/75 mg","اکهتیلکیستهینه / اسکوربیک اکید پوودهر خوراکی 600mg/75mg","اسید آسکوربیک","اسید آسکوربیک",MISMATCH
+795,11756,"ACETYLCYSTEINE / ASCORBIC ACID POWDER ORAL 600 mg/75 mg","اکهتیلکیستهینه / اسکوربیک اکید پوودهر خوراکی 600mg/75mg","اسید آسکوربیک","اسید آسکوربیک",MISMATCH
+796,11756,"ACETYLCYSTEINE / ASCORBIC ACID POWDER ORAL 600 mg/75 mg","اکهتیلکیستهینه / اسکوربیک اکید پوودهر خوراکی 600mg/75mg","اسید آسکوربیک","اسید آسکوربیک",MISMATCH
+797,11756,"ACETYLCYSTEINE / ASCORBIC ACID POWDER ORAL 600 mg/75 mg","اکهتیلکیستهینه / اسکوربیک اکید پوودهر خوراکی 600mg/75mg","اسید آسکوربیک","اسید آسکوربیک",MISMATCH
+2718,52622,"ASA / ASCORBIC ACID TABLET  EFFERVESCENT ORAL 400 mg/240 mg","آسپرین / اسکوربیک اکید هففهروهسکهنت قرص خوراکی 400mg/240mg","اسید آسکوربیک","اسید آسکوربیک",MISMATCH
+5891,52668,"CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE SYRUP ORAL 2 mg/15 mg/5 mg/5mL 120 mL","کلرفنیرامین / دکسترومتورفان / فنیل‌افرین شربت خوراکی 2mg/15mg/5mg/5mL 120mL","دکسترومتورفان / فنیل‌افرین","",OK
+7049,51940,"CODEINE PHOSPHATE / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 10 mg/100 mg/5 mg/5mL 60 mL","کدئین / گایافنزین / فنیل‌افرین فسفات شربت خوراکی 10mg/100mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+7050,51940,"CODEINE PHOSPHATE / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 10 mg/100 mg/5 mg/5mL 60 mL","کدئین / گایافنزین / فنیل‌افرین فسفات شربت خوراکی 10mg/100mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+7051,51940,"CODEINE PHOSPHATE / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 10 mg/100 mg/5 mg/5mL 60 mL","کدئین / گایافنزین / فنیل‌افرین فسفات شربت خوراکی 10mg/100mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+7052,51940,"CODEINE PHOSPHATE / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 10 mg/100 mg/5 mg/5mL 60 mL","کدئین / گایافنزین / فنیل‌افرین فسفات شربت خوراکی 10mg/100mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+7053,52185,"CODEINE PHOSPHATE / GUAIFENESIN SYRUP ORAL 10 mg/100 mg/5 mL 60 mL","کدئین / گایافنزین فسفات شربت خوراکی 10mg/100mg/5mL 60mL","گایافنزین","",OK
+7054,52185,"CODEINE PHOSPHATE / GUAIFENESIN SYRUP ORAL 10 mg/100 mg/5 mL 60 mL","کدئین / گایافنزین فسفات شربت خوراکی 10mg/100mg/5mL 60mL","گایافنزین","",OK
+7055,52185,"CODEINE PHOSPHATE / GUAIFENESIN SYRUP ORAL 10 mg/100 mg/5 mL 60 mL","کدئین / گایافنزین فسفات شربت خوراکی 10mg/100mg/5mL 60mL","گایافنزین","",OK
+7056,52185,"CODEINE PHOSPHATE / GUAIFENESIN SYRUP ORAL 10 mg/100 mg/5 mL 60 mL","کدئین / گایافنزین فسفات شربت خوراکی 10mg/100mg/5mL 60mL","گایافنزین","",OK
+7057,52185,"CODEINE PHOSPHATE / GUAIFENESIN SYRUP ORAL 10 mg/100 mg/5 mL 60 mL","کدئین / گایافنزین فسفات شربت خوراکی 10mg/100mg/5mL 60mL","گایافنزین","",OK
+7058,53047,"CODEINE PHOSPHATE / GUAIFENESIN SYRUP ORAL 7.5 mg/225 mg/5 mL 60 mL","کدئین / گایافنزین فسفات شربت خوراکی 7.5mg/225mg/5mL 60mL","گایافنزین","",OK
+7059,53046,"CODEINE PHOSPHATE / GUAIFENESIN SYRUP ORAL 8 mg/200 mg/5 mL 60 mL","کدئین / گایافنزین فسفات شربت خوراکی 8mg/200mg/5mL 60mL","گایافنزین","",OK
+7060,53046,"CODEINE PHOSPHATE / GUAIFENESIN SYRUP ORAL 8 mg/200 mg/5 mL 60 mL","کدئین / گایافنزین فسفات شربت خوراکی 8mg/200mg/5mL 60mL","گایافنزین","",OK
+8389,53393,"DEXTROMETHORPHAN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 10 mg/100 mg/5 mg/5mL 120 mL","دکسترومتورفان / گایافنزین / فنیل‌افرین شربت خوراکی 10mg/100mg/5mg/5mL 120mL","دکسترومتورفان / فنیل‌افرین / گایافنزین","",OK
+8390,53393,"DEXTROMETHORPHAN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 10 mg/100 mg/5 mg/5mL 120 mL","دکسترومتورفان / گایافنزین / فنیل‌افرین شربت خوراکی 10mg/100mg/5mg/5mL 120mL","دکسترومتورفان / فنیل‌افرین / گایافنزین","",OK
+8391,52877,"DEXTROMETHORPHAN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 10 mg/100 mg/5 mg/5mL 200 mL","دکسترومتورفان / گایافنزین / فنیل‌افرین شربت خوراکی 10mg/100mg/5mg/5mL 200mL","دکسترومتورفان / فنیل‌افرین / گایافنزین","",OK
+8392,52352,"DEXTROMETHORPHAN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 30 mg/200 mg/10 mg/5mL 60 mL","دکسترومتورفان / گایافنزین / فنیل‌افرین شربت خوراکی 30mg/200mg/10mg/5mL 60mL","دکسترومتورفان / فنیل‌افرین / گایافنزین","",OK
+8393,52352,"DEXTROMETHORPHAN / GUAIFENESIN / PHENYLEPHRINE SYRUP ORAL 30 mg/200 mg/10 mg/5mL 60 mL","دکسترومتورفان / گایافنزین / فنیل‌افرین شربت خوراکی 30mg/200mg/10mg/5mL 60mL","دکسترومتورفان / فنیل‌افرین / گایافنزین","",OK
+8394,53161,"DEXTROMETHORPHAN / GUAIFENESIN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/200 mg/30 mg/5mL 120 mL","دکسترومتورفان / گایافنزین / پسودوافدرین شربت خوراکی 15mg/200mg/30mg/5mL 120mL","دکسترومتورفان / گایافنزین / پسودوافدرین","",OK
+8395,53027,"DEXTROMETHORPHAN / GUAIFENESIN SYRUP ORAL 5 mg/100 mg/5mL 60 mL","دکسترومتورفان / گایافنزین شربت خوراکی 5mg/100mg/5mL 60mL","دکسترومتورفان / گایافنزین","",OK
+8396,53201,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 120 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 120mL","دکسترومتورفان / پسودوافدرین","",OK
+8397,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8398,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8399,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8400,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8401,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8402,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8403,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8404,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8405,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8406,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8407,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8408,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8409,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8410,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8411,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8412,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8413,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8414,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8415,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8416,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8417,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8418,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8419,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8420,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8421,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8422,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8423,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8424,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8425,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8426,408,"DEXTROMETHORPHAN / PSEUDOEPHEDRINE SYRUP ORAL 15 mg/30 mg/5mL 60 mL","دکسترومتورفان / پسودوافدرین شربت خوراکی 15mg/30mg/5mL 60mL","دکسترومتورفان / پسودوافدرین","",OK
+8427,18769,"DEXTROMETHORPHAN HYDROBROMIDE CAPSULE  LIQUID FILLED ORAL 15 mg","دکسترومتورفان هیدروبرومیده لیکوید فیللهد کپسول خوراکی 15mg","دکسترومتورفان","",OK
+8428,18769,"DEXTROMETHORPHAN HYDROBROMIDE CAPSULE  LIQUID FILLED ORAL 15 mg","دکسترومتورفان هیدروبرومیده لیکوید فیللهد کپسول خوراکی 15mg","دکسترومتورفان","",OK
+8429,18769,"DEXTROMETHORPHAN HYDROBROMIDE CAPSULE  LIQUID FILLED ORAL 15 mg","دکسترومتورفان هیدروبرومیده لیکوید فیللهد کپسول خوراکی 15mg","دکسترومتورفان","",OK
+8430,18769,"DEXTROMETHORPHAN HYDROBROMIDE CAPSULE  LIQUID FILLED ORAL 15 mg","دکسترومتورفان هیدروبرومیده لیکوید فیللهد کپسول خوراکی 15mg","دکسترومتورفان","",OK
+8431,18769,"DEXTROMETHORPHAN HYDROBROMIDE CAPSULE  LIQUID FILLED ORAL 15 mg","دکسترومتورفان هیدروبرومیده لیکوید فیللهد کپسول خوراکی 15mg","دکسترومتورفان","",OK
+8432,18769,"DEXTROMETHORPHAN HYDROBROMIDE CAPSULE  LIQUID FILLED ORAL 15 mg","دکسترومتورفان هیدروبرومیده لیکوید فیللهد کپسول خوراکی 15mg","دکسترومتورفان","",OK
+8433,406,"DEXTROMETHORPHAN HYDROBROMIDE SOLUTION  DROPS ORAL 4 mg/1mL 15 mL","دکسترومتورفان هیدروبرومیده محلول خوراکی 4mg/1mL 15mL","دکسترومتورفان","",OK
+8434,406,"DEXTROMETHORPHAN HYDROBROMIDE SOLUTION  DROPS ORAL 4 mg/1mL 15 mL","دکسترومتورفان هیدروبرومیده محلول خوراکی 4mg/1mL 15mL","دکسترومتورفان","",OK
+8435,51886,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 120 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 120mL","دکسترومتورفان","",OK
+8436,51886,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 120 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 120mL","دکسترومتورفان","",OK
+8437,51886,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 120 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 120mL","دکسترومتورفان","",OK
+8438,51886,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 120 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 120mL","دکسترومتورفان","",OK
+8439,51886,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 120 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 120mL","دکسترومتورفان","",OK
+8440,51886,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 120 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 120mL","دکسترومتورفان","",OK
+8441,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8442,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8443,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8444,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8445,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8446,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8447,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8448,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8449,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8450,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8451,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8452,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8453,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8454,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8455,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8456,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8457,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8458,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8459,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8460,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8461,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8462,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8463,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8464,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8465,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8466,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8467,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8468,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8469,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8470,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8471,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8472,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8473,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8474,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8475,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8476,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8477,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8478,405,"DEXTROMETHORPHAN HYDROBROMIDE SYRUP ORAL 15 mg/5mL 60 mL","دکسترومتورفان هیدروبرومیده شربت خوراکی 15mg/5mL 60mL","دکسترومتورفان","",OK
+8479,407,"DEXTROMETHORPHAN HYDROBROMIDE TABLET ORAL 15 mg","دکسترومتورفان هیدروبرومیده قرص خوراکی 15mg","دکسترومتورفان","",OK
+9210,51884,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 120 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 120mL","دیفن‌هیدرامین","",OK
+9211,51884,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 120 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 120mL","دیفن‌هیدرامین","",OK
+9212,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9213,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9214,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9215,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9216,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9217,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9218,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9219,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9220,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9221,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9222,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9223,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9224,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9225,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9226,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9227,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9228,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9229,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9230,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9231,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9232,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9233,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9234,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9235,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9236,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9237,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9238,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9239,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9240,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9241,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9242,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9243,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9244,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9245,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9246,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9247,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9248,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9249,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9250,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9251,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9252,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9253,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9254,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9255,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9256,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9257,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9258,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9259,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9260,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9261,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9262,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9263,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9264,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9265,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9266,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9267,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9268,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9269,456,"DIPHENHYDRAMINE / AMMONIUM CHLORIDE SYRUP ORAL 12.5 mg/125 mg/5mL 60 mL","دیفن‌هیدرامین / اممونیوم چلوریده شربت خوراکی 12.5mg/125mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9270,18777,"DIPHENHYDRAMINE HYDROCHLORIDE CAPSULE  LIQUID FILLED ORAL 25 mg","دیفن‌هیدرامین لیکوید فیللهد هیدروکلراید کپسول خوراکی 25mg","دیفن‌هیدرامین","",OK
+9271,18777,"DIPHENHYDRAMINE HYDROCHLORIDE CAPSULE  LIQUID FILLED ORAL 25 mg","دیفن‌هیدرامین لیکوید فیللهد هیدروکلراید کپسول خوراکی 25mg","دیفن‌هیدرامین","",OK
+9272,18777,"DIPHENHYDRAMINE HYDROCHLORIDE CAPSULE  LIQUID FILLED ORAL 25 mg","دیفن‌هیدرامین لیکوید فیللهد هیدروکلراید کپسول خوراکی 25mg","دیفن‌هیدرامین","",OK
+9273,18777,"DIPHENHYDRAMINE HYDROCHLORIDE CAPSULE  LIQUID FILLED ORAL 25 mg","دیفن‌هیدرامین لیکوید فیللهد هیدروکلراید کپسول خوراکی 25mg","دیفن‌هیدرامین","",OK
+9274,453,"DIPHENHYDRAMINE HYDROCHLORIDE INJECTION PARENTERAL 50 mg/1mL","دیفن‌هیدرامین هیدروکلراید آمپول تزریقی 50mg/1mL","دیفن‌هیدرامین","",OK
+9275,453,"DIPHENHYDRAMINE HYDROCHLORIDE INJECTION PARENTERAL 50 mg/1mL","دیفن‌هیدرامین هیدروکلراید آمپول تزریقی 50mg/1mL","دیفن‌هیدرامین","",OK
+9276,453,"DIPHENHYDRAMINE HYDROCHLORIDE INJECTION PARENTERAL 50 mg/1mL","دیفن‌هیدرامین هیدروکلراید آمپول تزریقی 50mg/1mL","دیفن‌هیدرامین","",OK
+9277,453,"DIPHENHYDRAMINE HYDROCHLORIDE INJECTION PARENTERAL 50 mg/1mL","دیفن‌هیدرامین هیدروکلراید آمپول تزریقی 50mg/1mL","دیفن‌هیدرامین","",OK
+9278,453,"DIPHENHYDRAMINE HYDROCHLORIDE INJECTION PARENTERAL 50 mg/1mL","دیفن‌هیدرامین هیدروکلراید آمپول تزریقی 50mg/1mL","دیفن‌هیدرامین","",OK
+9279,453,"DIPHENHYDRAMINE HYDROCHLORIDE INJECTION PARENTERAL 50 mg/1mL","دیفن‌هیدرامین هیدروکلراید آمپول تزریقی 50mg/1mL","دیفن‌هیدرامین","",OK
+9280,51885,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 120 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 120mL","دیفن‌هیدرامین","",OK
+9281,51885,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 120 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 120mL","دیفن‌هیدرامین","",OK
+9282,51885,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 120 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 120mL","دیفن‌هیدرامین","",OK
+9283,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9284,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9285,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9286,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9287,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9288,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9289,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9290,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9291,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9292,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9293,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9294,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9295,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9296,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9297,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9298,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9299,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9300,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9301,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9302,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9303,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9304,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9305,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9306,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9307,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9308,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9309,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9310,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9311,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9312,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9313,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9314,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9315,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9316,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9317,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9318,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9319,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9320,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9321,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9322,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9323,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9324,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9325,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9326,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9327,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9328,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9329,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9330,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9331,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+9332,454,"DIPHENHYDRAMINE HYDROCHLORIDE SOLUTION ORAL 12.5 mg/5mL 60 mL","دیفن‌هیدرامین هیدروکلراید محلول خوراکی 12.5mg/5mL 60mL","دیفن‌هیدرامین","",OK
+13461,51894,"GUAIFENESIN / CHLORPHENIRAMINE / PHENYLEPHRINE SYRUP ORAL 100 mg/2 mg/5 mg/5mL 60 mL","گایافنزین / کلرفنیرامین / فنیل‌افرین شربت خوراکی 100mg/2mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+13462,51894,"GUAIFENESIN / CHLORPHENIRAMINE / PHENYLEPHRINE SYRUP ORAL 100 mg/2 mg/5 mg/5mL 60 mL","گایافنزین / کلرفنیرامین / فنیل‌افرین شربت خوراکی 100mg/2mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+13463,51894,"GUAIFENESIN / CHLORPHENIRAMINE / PHENYLEPHRINE SYRUP ORAL 100 mg/2 mg/5 mg/5mL 60 mL","گایافنزین / کلرفنیرامین / فنیل‌افرین شربت خوراکی 100mg/2mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+13464,51894,"GUAIFENESIN / CHLORPHENIRAMINE / PHENYLEPHRINE SYRUP ORAL 100 mg/2 mg/5 mg/5mL 60 mL","گایافنزین / کلرفنیرامین / فنیل‌افرین شربت خوراکی 100mg/2mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+13465,51894,"GUAIFENESIN / CHLORPHENIRAMINE / PHENYLEPHRINE SYRUP ORAL 100 mg/2 mg/5 mg/5mL 60 mL","گایافنزین / کلرفنیرامین / فنیل‌افرین شربت خوراکی 100mg/2mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+13466,51894,"GUAIFENESIN / CHLORPHENIRAMINE / PHENYLEPHRINE SYRUP ORAL 100 mg/2 mg/5 mg/5mL 60 mL","گایافنزین / کلرفنیرامین / فنیل‌افرین شربت خوراکی 100mg/2mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+13467,51894,"GUAIFENESIN / CHLORPHENIRAMINE / PHENYLEPHRINE SYRUP ORAL 100 mg/2 mg/5 mg/5mL 60 mL","گایافنزین / کلرفنیرامین / فنیل‌افرین شربت خوراکی 100mg/2mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+13468,51894,"GUAIFENESIN / CHLORPHENIRAMINE / PHENYLEPHRINE SYRUP ORAL 100 mg/2 mg/5 mg/5mL 60 mL","گایافنزین / کلرفنیرامین / فنیل‌افرین شربت خوراکی 100mg/2mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+13469,51894,"GUAIFENESIN / CHLORPHENIRAMINE / PHENYLEPHRINE SYRUP ORAL 100 mg/2 mg/5 mg/5mL 60 mL","گایافنزین / کلرفنیرامین / فنیل‌افرین شربت خوراکی 100mg/2mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+13470,51894,"GUAIFENESIN / CHLORPHENIRAMINE / PHENYLEPHRINE SYRUP ORAL 100 mg/2 mg/5 mg/5mL 60 mL","گایافنزین / کلرفنیرامین / فنیل‌افرین شربت خوراکی 100mg/2mg/5mg/5mL 60mL","فنیل‌افرین / گایافنزین","",OK
+13471,22092,"GUAIFENESIN CAPSULE  GELATIN COATED ORAL 100 mg","گایافنزین گهلاتین کواتهد کپسول خوراکی 100mg","گایافنزین","",OK
+13472,22092,"GUAIFENESIN CAPSULE  GELATIN COATED ORAL 100 mg","گایافنزین گهلاتین کواتهد کپسول خوراکی 100mg","گایافنزین","",OK
+13473,22092,"GUAIFENESIN CAPSULE  GELATIN COATED ORAL 100 mg","گایافنزین گهلاتین کواتهد کپسول خوراکی 100mg","گایافنزین","",OK
+13474,22093,"GUAIFENESIN CAPSULE  GELATIN COATED ORAL 200 mg","گایافنزین گهلاتین کواتهد کپسول خوراکی 200mg","گایافنزین","",OK
+13475,22093,"GUAIFENESIN CAPSULE  GELATIN COATED ORAL 200 mg","گایافنزین گهلاتین کواتهد کپسول خوراکی 200mg","گایافنزین","",OK
+13476,22093,"GUAIFENESIN CAPSULE  GELATIN COATED ORAL 200 mg","گایافنزین گهلاتین کواتهد کپسول خوراکی 200mg","گایافنزین","",OK
+13477,52664,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 120 mL","گایافنزین شربت خوراکی 100mg/5mL 120mL","گایافنزین","",OK
+13478,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13479,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13480,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13481,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13482,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13483,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13484,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13485,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13486,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13487,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13488,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13489,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13490,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13491,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13492,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13493,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13494,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13495,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13496,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13497,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13498,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13499,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13500,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13501,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13502,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13503,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13504,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13505,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13506,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13507,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13508,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13509,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13510,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13511,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13512,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13513,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13514,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13515,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13516,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13517,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+13518,614,"GUAIFENESIN SYRUP ORAL 100 mg/5mL 60 mL","گایافنزین شربت خوراکی 100mg/5mL 60mL","گایافنزین","",OK
+22163,992,"PHENYLEPHRINE / ZINC SOLUTION  DROPS OPHTHALMIC 0.12 %/0.25 % 10 mL","فنیل‌افرین / زینک 0.12 % / 0.25 % محلول چشمی 10mL","فنیل‌افرین","",OK
+22164,1635,"PHENYLEPHRINE HYDROCHLORIDE INJECTION PARENTERAL 10 mg/1mL 1 mL","فنیل‌افرین هیدروکلراید آمپول تزریقی 10mg/1mL 1mL","فنیل‌افرین","",OK
+22165,1635,"PHENYLEPHRINE HYDROCHLORIDE INJECTION PARENTERAL 10 mg/1mL 1 mL","فنیل‌افرین هیدروکلراید آمپول تزریقی 10mg/1mL 1mL","فنیل‌افرین","",OK
+22166,1635,"PHENYLEPHRINE HYDROCHLORIDE INJECTION PARENTERAL 10 mg/1mL 1 mL","فنیل‌افرین هیدروکلراید آمپول تزریقی 10mg/1mL 1mL","فنیل‌افرین","",OK
+22167,1635,"PHENYLEPHRINE HYDROCHLORIDE INJECTION PARENTERAL 10 mg/1mL 1 mL","فنیل‌افرین هیدروکلراید آمپول تزریقی 10mg/1mL 1mL","فنیل‌افرین","",OK
+22168,1635,"PHENYLEPHRINE HYDROCHLORIDE INJECTION PARENTERAL 10 mg/1mL 1 mL","فنیل‌افرین هیدروکلراید آمپول تزریقی 10mg/1mL 1mL","فنیل‌افرین","",OK
+22169,1635,"PHENYLEPHRINE HYDROCHLORIDE INJECTION PARENTERAL 10 mg/1mL 1 mL","فنیل‌افرین هیدروکلراید آمپول تزریقی 10mg/1mL 1mL","فنیل‌افرین","",OK
+22170,1635,"PHENYLEPHRINE HYDROCHLORIDE INJECTION PARENTERAL 10 mg/1mL 1 mL","فنیل‌افرین هیدروکلراید آمپول تزریقی 10mg/1mL 1mL","فنیل‌افرین","",OK
+22171,1635,"PHENYLEPHRINE HYDROCHLORIDE INJECTION PARENTERAL 10 mg/1mL 1 mL","فنیل‌افرین هیدروکلراید آمپول تزریقی 10mg/1mL 1mL","فنیل‌افرین","",OK
+22172,1635,"PHENYLEPHRINE HYDROCHLORIDE INJECTION PARENTERAL 10 mg/1mL 1 mL","فنیل‌افرین هیدروکلراید آمپول تزریقی 10mg/1mL 1mL","فنیل‌افرین","",OK
+22173,988,"PHENYLEPHRINE HYDROCHLORIDE SOLUTION  DROPS NASAL 0.25 % 10 mL","فنیل‌افرین 0.25 % هیدروکلراید محلول بینی 10mL","فنیل‌افرین","",OK
+22174,988,"PHENYLEPHRINE HYDROCHLORIDE SOLUTION  DROPS NASAL 0.25 % 10 mL","فنیل‌افرین 0.25 % هیدروکلراید محلول بینی 10mL","فنیل‌افرین","",OK
+22175,988,"PHENYLEPHRINE HYDROCHLORIDE SOLUTION  DROPS NASAL 0.25 % 10 mL","فنیل‌افرین 0.25 % هیدروکلراید محلول بینی 10mL","فنیل‌افرین","",OK
+22176,989,"PHENYLEPHRINE HYDROCHLORIDE SOLUTION  DROPS NASAL 0.5 % 10 mL","فنیل‌افرین 0.5 % هیدروکلراید محلول بینی 10mL","فنیل‌افرین","",OK
+22177,989,"PHENYLEPHRINE HYDROCHLORIDE SOLUTION  DROPS NASAL 0.5 % 10 mL","فنیل‌افرین 0.5 % هیدروکلراید محلول بینی 10mL","فنیل‌افرین","",OK
+22178,989,"PHENYLEPHRINE HYDROCHLORIDE SOLUTION  DROPS NASAL 0.5 % 10 mL","فنیل‌افرین 0.5 % هیدروکلراید محلول بینی 10mL","فنیل‌افرین","",OK
+22179,989,"PHENYLEPHRINE HYDROCHLORIDE SOLUTION  DROPS NASAL 0.5 % 10 mL","فنیل‌افرین 0.5 % هیدروکلراید محلول بینی 10mL","فنیل‌افرین","",OK
+22180,991,"PHENYLEPHRINE HYDROCHLORIDE SOLUTION  DROPS OPHTHALMIC 5 % 10 mL","فنیل‌افرین 5 % هیدروکلراید محلول چشمی 10mL","فنیل‌افرین","",OK
+22181,51877,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.25 % 15 mL","فنیل‌افرین 0.25 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22182,51877,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.25 % 15 mL","فنیل‌افرین 0.25 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22183,51877,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.25 % 15 mL","فنیل‌افرین 0.25 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22184,51877,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.25 % 15 mL","فنیل‌افرین 0.25 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22185,51877,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.25 % 15 mL","فنیل‌افرین 0.25 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22186,51877,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.25 % 15 mL","فنیل‌افرین 0.25 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22187,12330,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.25 % 20 mL","فنیل‌افرین 0.25 % هیدروکلراید اسپری بینی 20mL","فنیل‌افرین","",OK
+22188,12330,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.25 % 20 mL","فنیل‌افرین 0.25 % هیدروکلراید اسپری بینی 20mL","فنیل‌افرین","",OK
+22189,12330,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.25 % 20 mL","فنیل‌افرین 0.25 % هیدروکلراید اسپری بینی 20mL","فنیل‌افرین","",OK
+22190,51878,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.5 % 15 mL","فنیل‌افرین 0.5 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22191,51878,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.5 % 15 mL","فنیل‌افرین 0.5 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22192,51878,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.5 % 15 mL","فنیل‌افرین 0.5 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22193,51878,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.5 % 15 mL","فنیل‌افرین 0.5 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22194,51878,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.5 % 15 mL","فنیل‌افرین 0.5 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22195,51878,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.5 % 15 mL","فنیل‌افرین 0.5 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22196,51878,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.5 % 15 mL","فنیل‌افرین 0.5 % هیدروکلراید اسپری بینی 15mL","فنیل‌افرین","",OK
+22197,10141,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.5 % 20 mL","فنیل‌افرین 0.5 % هیدروکلراید اسپری بینی 20mL","فنیل‌افرین","",OK
+22198,10141,"PHENYLEPHRINE HYDROCHLORIDE SPRAY NASAL 0.5 % 20 mL","فنیل‌افرین 0.5 % هیدروکلراید اسپری بینی 20mL","فنیل‌افرین","",OK
+23517,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+23518,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+23519,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+23520,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+23521,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+23522,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+23523,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+23524,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+23525,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+23526,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+23527,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+23528,1076,"PSEUDOEPHEDRINE HYDROCHLORIDE SYRUP ORAL 30 mg/5mL 60 mL","پسودوافدرین هیدروکلراید شربت خوراکی 30mg/5mL 60mL","پسودوافدرین","",OK
+27163,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27164,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27165,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27166,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27167,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27168,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27169,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27170,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27171,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27172,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27173,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27174,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27175,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27176,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27177,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27178,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27179,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27180,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27181,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27182,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27183,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27184,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27185,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27186,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27187,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27188,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27189,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27190,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27191,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27192,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27193,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27194,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27195,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27196,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27197,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27198,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK
+27199,1211,"THEOPHYLLINE / GUAIFENESIN SOLUTION ORAL 50 mg/30 mg/5mL 120 mL","تهوفیللینه / گایافنزین محلول خوراکی 50mg/30mg/5mL 120mL","گایافنزین","",OK

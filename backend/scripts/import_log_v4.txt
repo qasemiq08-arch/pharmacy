@@ -1,0 +1,13 @@
+2025-11-08T16:08:12.443Z - 🚀 Starting simple drug import process...
+2025-11-08T16:08:12.899Z - ✅ Database connected successfully.
+2025-11-08T16:08:13.030Z - ✅ IranDrug table created successfully.
+2025-11-08T16:08:13.031Z - 📖 Reading Excel file...
+2025-11-08T16:08:15.598Z - 📊 Found 29555 drug entries in Excel file
+2025-11-08T16:08:33.645Z - ❌ Error during import: Error
+    at Query.run (C:\Users\salam\Documents\trae_projects\pharmacy\backend\node_modules\sequelize\lib\dialects\postgres\query.js:50:25)
+    at C:\Users\salam\Documents\trae_projects\pharmacy\backend\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async PostgresQueryInterface.bulkInsert (C:\Users\salam\Documents\trae_projects\pharmacy\backend\node_modules\sequelize\lib\dialects\abstract\query-interface.js:346:21)
+    at async recursiveBulkCreate (C:\Users\salam\Documents\trae_projects\pharmacy\backend\node_modules\sequelize\lib\model.js:1697:25)
+    at async IranDrug.bulkCreate (C:\Users\salam\Documents\trae_projects\pharmacy\backend\node_modules\sequelize\lib\model.js:1786:12)
+    at async importSimpleDrugs (C:\Users\salam\Documents\trae_projects\pharmacy\backend\scripts\import_simple_v4.js:39:5)

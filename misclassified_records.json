@@ -1,0 +1,1906 @@
+[
+  {
+    "id": 565,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "AFICETAMOL   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 566,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN-BEHVAZAN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 567,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 568,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 571,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 572,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN BEHSA   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 574,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 575,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 579,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 580,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 613,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 75 mg",
+    "brandName": "TIPOL   SUPPOSITORY RECTAL 75 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 615,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 75 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 75 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 591,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN 325MG SUPP   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 595,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 596,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 597,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 600,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg  g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18077,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAJO-COLIT   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2325,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "AFIRECTIL   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2553,
+    "genericName": "ARTESUNATE SUPPOSITORY RECTAL 50 mg",
+    "brandName": "ARTESUNATE   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2548,
+    "genericName": "ARTESUNATE SUPPOSITORY RECTAL 100 mg",
+    "brandName": "GSONATE   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2552,
+    "genericName": "ARTESUNATE SUPPOSITORY RECTAL 200 mg",
+    "brandName": "ARTESUNATE   SUPPOSITORY RECTAL 200 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2550,
+    "genericName": "ARTESUNATE SUPPOSITORY RECTAL 200 mg",
+    "brandName": "GSUNATE   SUPPOSITORY RECTAL 200 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3933,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 5 mg",
+    "brandName": "BISACODYL   SUPPOSITORY RECTAL 5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3935,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 5 mg",
+    "brandName": "LAXADYL   SUPPOSITORY RECTAL 5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3936,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 5 mg",
+    "brandName": "BISACODYL-NAJO   SUPPOSITORY RECTAL 5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3939,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 5 mg",
+    "brandName": "BISACODYL EMAD   SUPPOSITORY RECTAL 5 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3918,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL-NAJO   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3912,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL BEHSA   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13987,
+    "genericName": "HYOSCINE-N-BUTYL BROMIDE SUPPOSITORY RECTAL 10 mg",
+    "brandName": "HYOSCINE-N-BUTYL BROMIDE   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8676,
+    "genericName": "DIAZEPAM SUPPOSITORY RECTAL 10 mg",
+    "brandName": "DIAZEPAM DESITIN   SUPPOSITORY RECTAL 10 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8852,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "LOFEDIC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8854,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8826,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC-EMAD   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8820,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "LOFEDIC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8867,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13395,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 1 g",
+    "brandName": "LAXATOR   SUPPOSITORY RECTAL 1 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13396,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 1 g",
+    "brandName": "GLYCERIN-NAJO   SUPPOSITORY RECTAL 1 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8878,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC SODIUM   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14734,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN-BEHVAZAN   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14735,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14717,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN-NAJO   SUPPOSITORY RECTAL 100 mg  g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14719,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN-BEHVAZAN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14721,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14722,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14724,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14726,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14728,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOCID   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14730,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOZAN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18071,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "PENTACOL   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18072,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "ASACOL   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19941,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAPROXEN   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19936,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "AFIROXEN   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19937,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAPROXEN-EMAD   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19938,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAPROXEN   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 20901,
+    "genericName": "ONDANSETRON SUPPOSITORY RECTAL 16 mg",
+    "brandName": "ONDANSETRON   SUPPOSITORY RECTAL 16 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 20900,
+    "genericName": "ONDANSETRON SUPPOSITORY RECTAL 16 mg",
+    "brandName": "ONDANSETRON   SUPPOSITORY RECTAL 16 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 22489,
+    "genericName": "PIROXICAM SUPPOSITORY RECTAL 20 mg",
+    "brandName": "PIROXICAM-EMAD   SUPPOSITORY RECTAL 20 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 22490,
+    "genericName": "PIROXICAM SUPPOSITORY RECTAL 20 mg",
+    "brandName": "PIROXICAM-BEHVAZAN   SUPPOSITORY RECTAL 20 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19943,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAPROXEN   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19942,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAPROXEN-BEHVAZAN   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 570,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN-EMAD   SUPPOSITORY RECTAL 125 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 578,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 585,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 586,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN-EMAD   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 593,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN-EMAD   SUPPOSITORY RECTAL 325 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 599,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 604,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 606,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 614,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 75 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 75 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3937,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 5 mg",
+    "brandName": "BISACODYL   SUPPOSITORY RECTAL 5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2549,
+    "genericName": "ARTESUNATE SUPPOSITORY RECTAL 200 mg",
+    "brandName": "ARTESUNATE   SUPPOSITORY RECTAL 200 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2551,
+    "genericName": "ARTESUNATE SUPPOSITORY RECTAL 200 mg",
+    "brandName": "ARTESUNATE   SUPPOSITORY RECTAL 200 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18049,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 1000 mg",
+    "brandName": "PENTASA   SUPPOSITORY RECTAL 1000 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18050,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 1000 mg",
+    "brandName": "PENTASA   SUPPOSITORY RECTAL 1000 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18051,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 1000 mg",
+    "brandName": "PENTASA   SUPPOSITORY RECTAL 1000 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18059,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "ASACOL   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18060,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "MESALAZINE-EMAD   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18063,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "COLIVA   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13394,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 1 g",
+    "brandName": "GLYCERIN-BEHVAZAN   SUPPOSITORY RECTAL 1 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13397,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 1 g",
+    "brandName": "LAXATOR   SUPPOSITORY RECTAL 1 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13398,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 1 g",
+    "brandName": "LAXERIN   SUPPOSITORY RECTAL 1 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13399,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 1 g",
+    "brandName": "LAXERIN   SUPPOSITORY RECTAL 1 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13401,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 2 g",
+    "brandName": "GLYCERIN-BEHVAZAN   SUPPOSITORY RECTAL 2 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13402,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 2 g",
+    "brandName": "GLYCERIN-NAJO   SUPPOSITORY RECTAL 2 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13403,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 2 g",
+    "brandName": "LAXATOR   SUPPOSITORY RECTAL 2 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13404,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 2 g",
+    "brandName": "LAXERIN   SUPPOSITORY RECTAL 2 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 590,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN-BEHVAZAN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 594,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 581,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 598,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 602,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 610,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3938,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 5 mg",
+    "brandName": "BISACODYL   SUPPOSITORY RECTAL 5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2334,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "ANTIHEMORRHOID   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2326,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "ANTIHEMORRHOID   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2556,
+    "genericName": "ARTESUNATE SUPPOSITORY RECTAL 50 mg",
+    "brandName": "ARTESUNATE   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2554,
+    "genericName": "ARTESUNATE SUPPOSITORY RECTAL 50 mg",
+    "brandName": "GSONATE   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3916,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL 10MG SUPP   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3920,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "DUSALAX   SUPPOSITORY RECTAL 10 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3934,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 5 mg",
+    "brandName": "BISACODYL   SUPPOSITORY RECTAL 5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13988,
+    "genericName": "HYOSCINE-N-BUTYL BROMIDE SUPPOSITORY RECTAL 7.5 mg",
+    "brandName": "HYOSCINE-N-BUTYL BROMIDE   SUPPOSITORY RECTAL 7.5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8678,
+    "genericName": "DIAZEPAM SUPPOSITORY RECTAL 5 mg",
+    "brandName": "DIAZEPAM DESITIN   SUPPOSITORY RECTAL 5 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8821,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "AFICLONAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8825,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC-NAJO   SUPPOSITORY RECTAL 100 mg  g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8829,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8853,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "AFICLONAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8861,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC-EMAD   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14196,
+    "genericName": "IBUPROFEN SUPPOSITORY RECTAL 150 mg",
+    "brandName": "IBUPROFEN-BEHVAZAN   SUPPOSITORY RECTAL 150 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14197,
+    "genericName": "IBUPROFEN SUPPOSITORY RECTAL 150 mg",
+    "brandName": "IBUPROFEN-150EMAD   SUPPOSITORY RECTAL 150 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14198,
+    "genericName": "IBUPROFEN SUPPOSITORY RECTAL 60 mg",
+    "brandName": "IBUPROFEN-60EMAD   SUPPOSITORY RECTAL 60 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14199,
+    "genericName": "IBUPROFEN SUPPOSITORY RECTAL 75 mg",
+    "brandName": "IBUPROFEN   SUPPOSITORY RECTAL 75 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14200,
+    "genericName": "IBUPROFEN SUPPOSITORY RECTAL 75 mg",
+    "brandName": "IBUPROFEN-75EMAD   SUPPOSITORY RECTAL 75 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18075,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "MESALAZINE   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14718,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN-EMAD   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14723,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN BEHSA   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14727,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14732,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN-NAJO   SUPPOSITORY RECTAL 100 mg  g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14739,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN BEHSA   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14744,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14748,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN-EMAD   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14736,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14738,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN-EMAD   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14741,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 50 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14731,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN-EMAD   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14749,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN-NAJO   SUPPOSITORY RECTAL 50 mg  g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19944,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAPROXEN   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 22491,
+    "genericName": "PIROXICAM SUPPOSITORY RECTAL 20 mg",
+    "brandName": "PIROXICAM-EMAD   SUPPOSITORY RECTAL 20 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8849,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC SODIUM   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13400,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 2 g",
+    "brandName": "LAXATOR   SUPPOSITORY RECTAL 2 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8837,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC SODIUM   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8860,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18061,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "MESALAZINE-NAJO   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18069,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "ASACOL   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19940,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAPROXEN   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19945,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAPROXEN   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 592,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 611,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 576,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3926,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL EMAD   SUPPOSITORY RECTAL 10 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8838,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8858,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8859,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC-BEHVAZAN   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8875,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14737,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDIC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14746,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "SANDOZ INDOMETHACIN   SUPPOSITORY RECTAL 50 mg  {dose}",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2324,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "ANTIHEMORRHOID-NAJO   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg  g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2328,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "IPROID   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3917,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "LAXADYL   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3921,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL SOPHARMA   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3927,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "LAXAREST   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3929,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISAX   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3932,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 5 mg",
+    "brandName": "BISACODYL BEHSA   SUPPOSITORY RECTAL 5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8677,
+    "genericName": "DIAZEPAM SUPPOSITORY RECTAL 5 mg",
+    "brandName": "DIAZEPAM-BEHVAZAN   SUPPOSITORY RECTAL 5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8824,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC SODIUM 100MG SUPP   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8831,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8833,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC-EMAD   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8836,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8844,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC SODIUM   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8856,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC-NAJO   SUPPOSITORY RECTAL 50 mg  g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8857,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8864,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLEN   SUPPOSITORY RECTAL 50 mg  {dose}",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14195,
+    "genericName": "IBUPROFEN SUPPOSITORY RECTAL 150 mg",
+    "brandName": "IBUPROFEN   SUPPOSITORY RECTAL 150 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14716,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOSUPP   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14720,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDIC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14725,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18052,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 1000 mg",
+    "brandName": "PENTASA   SUPPOSITORY RECTAL 1000 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18057,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 1000 mg",
+    "brandName": "ASACOL   SUPPOSITORY RECTAL 1000 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18062,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "MESALAZINE   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18066,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "ASACOL   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18073,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "MEZALON   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19681,
+    "genericName": "MORPHINE SULFATE SUPPOSITORY RECTAL 10 mg",
+    "brandName": "OPIRECT   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19939,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAPROXEN-BEHVAZAN   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19946,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAPROZAN   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 19947,
+    "genericName": "NAPROXEN SUPPOSITORY RECTAL 500 mg",
+    "brandName": "NAPROXEN   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 22488,
+    "genericName": "PIROXICAM SUPPOSITORY RECTAL 20 mg",
+    "brandName": "PIROXICAM-BEHVAZAN   SUPPOSITORY RECTAL 20 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 609,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETOMINOZAN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 612,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 589,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 588,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 582,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 573,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 601,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN-EMAD   SUPPOSITORY RECTAL 325 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 569,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN-NAJO   SUPPOSITORY RECTAL 125 mg  g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 577,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 603,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 605,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 607,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 608,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 325 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 325 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 584,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETOMINOZAN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 587,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 583,
+    "genericName": "ACETAMINOPHEN SUPPOSITORY RECTAL 125 mg",
+    "brandName": "ACETAMINOPHEN-BEHVAZAN   SUPPOSITORY RECTAL 125 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2330,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "ANTIHEMORRHOID   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2331,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "ANTIHEMORRHOID   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2329,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "ANTIHEMORRHOID-EMAD   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2333,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "ANTIHEMORRHOID-NAJO   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2335,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "HEMOROZAN   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2332,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "ANTIHEMORRHOID   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2336,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "ANTIHEMORRHOID   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2327,
+    "genericName": "ANTIHEMORRHOID SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "brandName": "ANTIHEMORRHOID-BEHVAZAN   SUPPOSITORY RECTAL 60 mg/5 mg/50 mg/400 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2557,
+    "genericName": "ARTESUNATE SUPPOSITORY RECTAL 50 mg",
+    "brandName": "ARTESUNATE   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 2555,
+    "genericName": "ARTESUNATE SUPPOSITORY RECTAL 50 mg",
+    "brandName": "GSUNATE   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3913,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL-BEHVAZAN   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3914,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3915,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3919,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "KUDONE   SUPPOSITORY RECTAL 10 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3922,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "DULCOLAX   SUPPOSITORY RECTAL 10 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3923,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3924,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3928,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL-BEHVAZAN   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3925,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3930,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3931,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 10 mg",
+    "brandName": "BISACODYL-NAJO   SUPPOSITORY RECTAL 10 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3940,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 5 mg",
+    "brandName": "LAXAREST   SUPPOSITORY RECTAL 5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3941,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 5 mg",
+    "brandName": "BISACODYL   SUPPOSITORY RECTAL 5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 3942,
+    "genericName": "BISACODYL SUPPOSITORY RECTAL 5 mg",
+    "brandName": "BISACODYL-NAJO   SUPPOSITORY RECTAL 5 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8828,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC-BEHVAZAN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8822,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8823,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8830,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC BEHSA   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8832,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLEN   SUPPOSITORY RECTAL 100 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8834,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8851,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8835,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8839,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC-NAJO   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8840,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8842,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8843,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICOZAN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8846,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICOZAN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8847,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICOZAN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8848,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8850,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOSANTE   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8827,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8841,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC-BEHVAZAN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8845,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 100 mg",
+    "brandName": "DICLOFENAC-EMAD   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8855,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC SODIUM 50MG SUPP   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8870,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8872,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8873,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICOZAN   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8876,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC-EMAD   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8868,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8877,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "LOFEDIC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8880,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8862,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC BEHSA   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8863,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8866,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC-EMAD   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8871,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8879,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOSANTE   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8865,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8869,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 8874,
+    "genericName": "DICLOFENAC SODIUM SUPPOSITORY RECTAL 50 mg",
+    "brandName": "DICLOFENAC   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14729,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOSUPP   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14733,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 100 mg",
+    "brandName": "INDOMETACIN   SUPPOSITORY RECTAL 100 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14742,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN-NAJO   SUPPOSITORY RECTAL 50 mg  g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14743,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 13405,
+    "genericName": "GLYCERIN SUPPOSITORY RECTAL 2 g",
+    "brandName": "LAXERIN   SUPPOSITORY RECTAL 2 g",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14745,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14747,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOSUPP   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14750,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOMETHACIN   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 14740,
+    "genericName": "INDOMETHACIN SUPPOSITORY RECTAL 50 mg",
+    "brandName": "INDOSUPP   SUPPOSITORY RECTAL 50 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18064,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "ASACOL   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18065,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "ASACOL   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18067,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "ASACOL   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18068,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "ASACOL   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18070,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "PENTACOL   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18074,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "MESALAZINE-EMAD   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18076,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 500 mg",
+    "brandName": "AFILAZINE   SUPPOSITORY RECTAL 500 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18056,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 1000 mg",
+    "brandName": "PENTASA   SUPPOSITORY RECTAL 1000 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18058,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 1000 mg",
+    "brandName": "PENTASA   SUPPOSITORY RECTAL 1000 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18053,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 1000 mg",
+    "brandName": "MESALAZINE   SUPPOSITORY RECTAL 1000 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18054,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 1000 mg",
+    "brandName": "MESALAZINE EMAD   SUPPOSITORY RECTAL 1000 mg  mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  },
+  {
+    "id": 18055,
+    "genericName": "MESALAZINE SUPPOSITORY RECTAL 1000 mg",
+    "brandName": "PENTASA   SUPPOSITORY RECTAL 1000 mg",
+    "dosageForm": "Suppository",
+    "administrationRoute": "Oral"
+  }
+]

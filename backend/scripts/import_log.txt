@@ -1,0 +1,21 @@
+2025-11-08T15:22:03.581Z - 🚀 Starting Iran Pharma drug import process...
+2025-11-08T15:22:05.020Z - ✅ Database connected successfully.
+2025-11-08T15:22:05.021Z - 📖 Reading Excel file...
+2025-11-08T15:22:09.367Z - 📊 Found 29555 drug entries in Excel file
+2025-11-08T15:25:03.021Z - 
+🎉 === IMPORT SUMMARY ===
+2025-11-08T15:25:03.022Z - 📋 Total rows processed: 29555
+2025-11-08T15:25:03.022Z - ✅ Successfully imported: 0
+2025-11-08T15:25:03.023Z - ⏭️  Skipped rows: 29555
+2025-11-08T15:25:03.023Z - 🔄 Duplicate products: 0
+2025-11-08T15:25:03.023Z - ❌ Errors encountered: 29555
+2025-11-08T15:25:03.024Z - 
+📋 First 5 errors:
+2025-11-08T15:25:03.024Z -   - Row 2: column "onlinePrice" does not exist
+2025-11-08T15:25:03.024Z -   - Row 3: column "onlinePrice" does not exist
+2025-11-08T15:25:03.024Z -   - Row 4: column "onlinePrice" does not exist
+2025-11-08T15:25:03.025Z -   - Row 5: column "onlinePrice" does not exist
+2025-11-08T15:25:03.025Z -   - Row 6: column "onlinePrice" does not exist
+2025-11-08T15:25:03.025Z -   ... and 29550 more errors
+2025-11-08T15:25:03.025Z - 
+✨ Drug import completed successfully!

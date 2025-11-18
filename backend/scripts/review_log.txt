@@ -1,0 +1,5 @@
+2025-11-08T17:13:21.660Z - 🚀 Starting translation review...
+2025-11-08T17:13:21.695Z - ✅ Database connection OK
+2025-11-08T17:13:21.711Z - ❌ ERROR: SQLITE_ERROR: no such table: IranDrugs
+2025-11-08T17:13:21.742Z - 
+🔚 Review finished.

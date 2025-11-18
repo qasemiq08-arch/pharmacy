@@ -1,0 +1,33 @@
+
+[
+  {
+    "name": "قرص استامینوفن 325 میلی گرم",
+    "englishName": "Acetaminophen 325mg Tablet",
+    "genericName": "Acetaminophen",
+    "ircCode": "1228021919",
+    "dosage": "325 میلی گرم",
+    "form": "قرص",
+    "packaging": "جعبه 100 عددی",
+    "manufacturer": "داروسازی دکتر عبیدی",
+    "description": "مسکن و تب بر",
+    "purchasePrice": 5000,
+    "sellingPrice": 7000,
+    "category": "ضد درد",
+    "supplier": "پخش البرز"
+  },
+  {
+    "name": "کپسول آموکسی سیلین 500 میلی گرم",
+    "englishName": "Amoxicillin 500mg Capsule",
+    "genericName": "Amoxicillin",
+    "ircCode": "1228022338",
+    "dosage": "500 میلی گرم",
+    "form": "کپسول",
+    "packaging": "جعبه 100 عددی",
+    "manufacturer": "داروسازی کوثر",
+    "description": "آنتی بیوتیک",
+    "purchasePrice": 12000,
+    "sellingPrice": 15000,
+    "category": "ضد باکتری",
+    "supplier": "پخش رازی"
+  }
+]

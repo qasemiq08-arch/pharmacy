@@ -1,0 +1,213 @@
+.sales-container {
+  display: flex;
+  direction: rtl;
+  font-family: var(--font-family-base);
+  padding: 20px;
+  gap: 20px;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.sales-main {
+  flex: 3;
+}
+
+.sales-sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.product-search, .cart, .customer-info, .payments {
+  background-color: var(--color-surface);
+  padding: 20px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+.customer-top {
+  background-color: var(--color-surface);
+  padding: 12px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+  margin-bottom: 16px;
+}
+
+.product-search h2, .cart h2, .customer-info h2, .customer-top h2, .payments h2 {
+  margin-top: 0;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  color: var(--color-text);
+}
+.customer-top h2 { font-size: 1rem; padding-bottom: 8px; margin-bottom: 12px; }
+
+.product-search input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 15px;
+  background: var(--color-input-bg);
+  color: var(--color-text);
+}
+
+.product-search input::placeholder {
+  color: var(--color-muted);
+}
+
+.search-results {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.search-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.search-item:last-child {
+  border-bottom: none;
+}
+
+.search-item button {
+  background-color: var(--color-success);
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cart-item input {
+  width: 50px;
+  text-align: center;
+  background: var(--color-input-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.cart-total {
+  text-align: left;
+  margin-top: 20px;
+  font-size: 1em;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.customer-info input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 10px;
+  background: var(--color-input-bg);
+  color: var(--color-text);
+}
+
+.payments input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 10px;
+  background: var(--color-input-bg);
+  color: var(--color-text);
+}
+
+.cart input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 10px;
+  background: var(--color-input-bg);
+  color: var(--color-text);
+}
+
+.customer-info input::placeholder {
+  color: var(--color-muted);
+}
+
+.payments input::placeholder {
+  color: var(--color-muted);
+}
+
+.cart input::placeholder {
+  color: var(--color-muted);
+}
+
+.mode-switch { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+.segmented { display: inline-flex; background: var(--color-surface-elevated); border: 1px solid var(--color-border); border-radius: var(--radius-sm); overflow: hidden; }
+.segmented button { padding: 8px 12px; background: transparent; color: var(--color-text); border: none; cursor: pointer; }
+.segmented button.active { background: var(--color-primary); color: var(--color-text-inverse); }
+.segmented button:not(.active):hover { background: var(--color-menu-hover-bg); }
+
+.controls-row { display: flex; flex-direction: row; align-items: center; gap: 8px; flex-wrap: nowrap; justify-content: flex-start; }
+.controls-row .segmented.compact { display: inline-flex; align-items: center; }
+.controls-row .segmented.compact button { height: 36px; min-width: 120px; }
+@media (max-width: 768px) { .controls-row { flex-wrap: wrap; } }
+.segmented.compact { gap: 0; }
+.segmented.compact button { padding: 4px 8px; gap: 6px; }
+.segmented.compact button i { font-size: 14px; }
+.segmented.compact button .label { font-size: 12px; }
+@media (max-width: 768px) { .segmented.compact button .label { display: none; } }
+
+.insurance-group { display: flex; align-items: center; gap: 12px; margin: 8px 0; }
+.insurance-group .label { color: var(--color-muted); }
+.insurance-group label { display: inline-flex; align-items: center; gap: 6px; }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: center; }
+.grid-2.compact { gap: 20px; }
+.customer-top .grid-2.compact { gap: 24px; }
+.customer-top .controls-row { margin-bottom: 12px; }
+.customer-top .grid-2.compact { gap: 20px; }
+.grid-2 label { display: block; margin-bottom: 6px; color: var(--color-text); }
+.customer-top input { margin-bottom: 6px; padding: 6px; height: 32px; font-size: 0.85rem; }
+.customer-top .insurance input { padding: 6px; height: 32px; margin-bottom: 6px; }
+.customer-top .segmented.compact button { height: 30px; min-width: 96px; padding: 2px 8px; gap: 4px; }
+.customer-top .controls-row { gap: 4px; margin-bottom: 6px; }
+.customer-top .grid-2.compact { gap: 24px; }
+.checkbox-inline { display: inline-flex; align-items: center; gap: 8px; margin: 8px 0; }
+.error-list { margin-top: 10px; }
+.error-item { background: #fde68a; color: #111827; border: 1px solid #f59e0b; padding: 6px 10px; border-radius: var(--radius-sm); margin-bottom: 6px; }
+
+.checkout-btn {
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: var(--radius-md);
+  font-size: 1.1em;
+  cursor: pointer;
+  width: 100%;
+}
+
+.checkout-btn:disabled {
+  background-color: var(--color-border);
+  color: var(--color-muted);
+  cursor: not-allowed;
+}
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; align-items: center; }
+.grid-3.compact { gap: 16px; }
+.customer-top .grid-2.compact > div, .customer-top .grid-3.compact > div { padding: 8px; }
+.insurance .grid-2.compact > div { padding: 8px; }
+.grid-2.compact input, .grid-3.compact input { width: 100%; }
+.insurance-group { gap: 10px; }
+.grid-3 input { width: 100%; }
+.segmented.compact button { height: 36px; min-width: 120px; display: inline-flex; align-items: center; justify-content: center; }
